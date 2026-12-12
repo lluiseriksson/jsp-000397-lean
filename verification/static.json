@@ -1,0 +1,180 @@
+{
+  "reference_sha256": "ea0e9d6b2818b1cf68291b1bbf81f4c161ad841ab9319e00fc17e9f2d93d5966",
+  "statement_sha256": "352a990bb128931dc452a65662f44abf29d9109ab5524fc667cf25abe6fa7e8a",
+  "byte_match": true,
+  "modules": {
+    "JSP000397": {
+      "path": "JSP000397.lean",
+      "sha256": "aef6d57f6b64bbb6d625d5c866333f1d9470161180eeec2121a863ec53af2092",
+      "imports": [
+        "JSP000397.Erdos491"
+      ],
+      "flags": []
+    },
+    "JSP000397.Erdos491": {
+      "path": "JSP000397/Erdos491.lean",
+      "sha256": "0451cf4f1c60207f526ecef850748d7ed182efb74beebaca2a204a4e0b83357f",
+      "imports": [
+        "JSP000397.WirsingCore"
+      ],
+      "flags": []
+    },
+    "JSP000397.WirsingCore": {
+      "path": "JSP000397/WirsingCore.lean",
+      "sha256": "2909fb0eff99a76c22b3a461e94be432bbac31d4313d462c6deda0ced56591fc",
+      "imports": [
+        "JSP000397.Homogeneous",
+        "JSP000397.PrimeScales"
+      ],
+      "flags": []
+    },
+    "JSP000397.Homogeneous": {
+      "path": "JSP000397/Homogeneous.lean",
+      "sha256": "3a237031d2562d34309debab184be9d895b1547cd55f68a72f458254acdbc31e",
+      "imports": [
+        "JSP000397.Powers"
+      ],
+      "flags": []
+    },
+    "JSP000397.Powers": {
+      "path": "JSP000397/Powers.lean",
+      "sha256": "812add4442ed5f06ffbadca458dac03bb68295cbff279c20facdc06a8a802d47",
+      "imports": [
+        "JSP000397.Defs"
+      ],
+      "flags": []
+    },
+    "JSP000397.Defs": {
+      "path": "JSP000397/Defs.lean",
+      "sha256": "6227953101cbc3defe8abf8cc59ec9f6b4cf8c2bd9c8d1dd45a41d091ae04ccd",
+      "imports": [
+        "Mathlib"
+      ],
+      "flags": []
+    },
+    "JSP000397.PrimeScales": {
+      "path": "JSP000397/PrimeScales.lean",
+      "sha256": "f496a26b463b2fa3076fc2e0deda4dd01a5f35c6179a2f1224ed3383d8d39e99",
+      "imports": [
+        "JSP000397.WirsingStep1",
+        "ErdosProblems.Erdos491.PrimeDensity",
+        "ErdosProblems.Erdos491.DensityContradiction"
+      ],
+      "flags": []
+    },
+    "JSP000397.WirsingStep1": {
+      "path": "JSP000397/WirsingStep1.lean",
+      "sha256": "2b099b8431f2b1f7094ab422e018592110263dcbebb4cc642dfd7664b82cdd5c",
+      "imports": [
+        "JSP000397.Defs"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.PrimeDensity": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/PrimeDensity.lean",
+      "sha256": "788b5c13275400a0ffca4c8fa31d83869a965a1666d6c2b023e97eb08881f6fb",
+      "imports": [
+        "ErdosProblems.Erdos491.LargePrimes"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.LargePrimes": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/LargePrimes.lean",
+      "sha256": "90a5e54e89300c68f360f54addb3311fa8e9dbb35431281d294e2c7a2b708e2c",
+      "imports": [
+        "ErdosProblems.Erdos491.SmallPrimes"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.SmallPrimes": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/SmallPrimes.lean",
+      "sha256": "846fedb76bf95b88f4bcfaf7a9b0ad369e0b27ac2f180a5fa709185d2ae80388",
+      "imports": [
+        "ErdosProblems.Erdos491.AffineValuations"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.AffineValuations": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/AffineValuations.lean",
+      "sha256": "a5a62a46716020c04832808051a15dfc31b133c282a00825a623b37a510416de",
+      "imports": [
+        "ErdosProblems.Erdos491.Growth"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.Growth": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/Growth.lean",
+      "sha256": "c21cde9d8dfc115e4756fd2578bdb4bec5277f168e33df506380d0e1ca23402a",
+      "imports": [
+        "ErdosProblems.Erdos491.Basic"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.Basic": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/Basic.lean",
+      "sha256": "43ca15f22a48f07bb450047cf9151d2182e7b36a1b8adedba899087fffe3d940",
+      "imports": [
+        "Mathlib",
+        "ErdosProblems.Erdos491.Mate",
+        "ErdosProblems.Erdos491.Limit"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.Mate": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/Mate.lean",
+      "sha256": "cedc103add3c5f501c5fae3c0d7f532ea8c3be99496f33181f3ca3d4245e2686",
+      "imports": [
+        "Mathlib"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.Limit": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/Limit.lean",
+      "sha256": "74bd42c10ca2bfedfe9275a69f5cc7cd9dcd0b4d434e82dcd966f3a97941f2f5",
+      "imports": [
+        "Mathlib"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.DensityContradiction": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/DensityContradiction.lean",
+      "sha256": "3f1a28dafbe732877274ac941786c5d84e62ead036415bd0cf6784dbb7e9e2e1",
+      "imports": [
+        "ErdosProblems.Erdos491.SieveBounds"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.SieveBounds": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/SieveBounds.lean",
+      "sha256": "e87c7fe3c1a992af52ebe9e82e4c1b0834ebdce92dcf57c276fb4a40f3ceadd0",
+      "imports": [
+        "ErdosProblems.Erdos491.AffineSieve"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.AffineSieve": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/AffineSieve.lean",
+      "sha256": "f74ddd77ca12aff3fb98a48fc3fbec976142829a179fb8e43e39555ad998a5b0",
+      "imports": [
+        "ErdosProblems.Erdos491.ResidueSieve"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.ResidueSieve": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/ResidueSieve.lean",
+      "sha256": "ad4801f4c9bce426e06a446cbbcb4b376d8a93c506c9bbfbfa6b5bfece047d06",
+      "imports": [
+        "ErdosProblems.Erdos491.PeriodicSieve"
+      ],
+      "flags": []
+    },
+    "ErdosProblems.Erdos491.PeriodicSieve": {
+      "path": "external/lean-proofs/src/latest/ErdosProblems/Erdos491/PeriodicSieve.lean",
+      "sha256": "600bcce4e9c288d458ce111cef4e2aa74cb7237e506dab6a699cb13e65d7f162",
+      "imports": [
+        "Mathlib"
+      ],
+      "flags": []
+    }
+  }
+}

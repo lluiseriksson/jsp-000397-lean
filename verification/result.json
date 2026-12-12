@@ -1,0 +1,281 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "9fcc415bd0b091db52978c1d2f6295caea45ed05",
+    "git_status": "?? JSP000397/AuditBridge.lean",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000397/AuditBridge.lean": "b1ca40462bb83534c04cdedb2a630403d9ff308ea97e5454ece8e4bcef0166d5",
+      "JSP000397/Erdos491.lean": "0451cf4f1c60207f526ecef850748d7ed182efb74beebaca2a204a4e0b83357f",
+      "lake-manifest.json": "1e9f9c4f8314c3767d392e66fc94251e7b2f4635de3faf2fab23716ac95f7d15",
+      "lakefile.lean": null,
+      "lakefile.toml": "e566024c7f8a1b26794e8f4e6b83a2a7513102790bd706e5b09a67cfc71be70d",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "--version"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.064,
+      "log_sha256": "36526a338068c343bedff5daa38fec328b4f722df1e8f0b5d026d4f0f908f3a3"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.715,
+      "log_sha256": "355a9a028f81641782d75d6e6b58dec70f29d2f61238a9e271690259d9bf5680"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+JSP000397.Erdos491"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 2.868,
+      "log_sha256": "2379e66ee777b624dcfa99f350f8a9383b62aa288549454d38b0f7e61d5965c8"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/lean-verify-491-GCjr43S2/proof/JSP000397/Erdos491.lean"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 4.821,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/lean-verify-491-GCjr43S2/check/Audit0000.lean"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 4.872,
+      "log_sha256": "632bfd688c6113a6cf74f93ca6f402cd99089b7a327da86e7c4365351e5d0603"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+JSP000397.AuditBridge"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/0001-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 6.825,
+      "log_sha256": "65d2b9fb2ed74917bf545a55dc810e6241861ae7035405e3f7f43e6b18255039"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/lean-verify-491-GCjr43S2/proof/JSP000397/AuditBridge.lean"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/0001-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 4.821,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/tmp/lean-verify-491-GCjr43S2/check/Audit0001.lean"
+      ],
+      "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+      "log": "/tmp/lean-verify-491-GCjr43S2/check/0001-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 4.871,
+      "log_sha256": "f9048a44296f42c12ab4035bad252ec91a94c280bce816c043a2da2a66834ed3"
+    }
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "declaration": "JSP000397.erdos_491",
+      "audit_file": "/tmp/lean-verify-491-GCjr43S2/check/Audit0000.lean",
+      "audit_sha256": "9f96b18533ce3cd86a9690b74715e1fff9b2420e1197d9cbb73877c564342bd2",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+JSP000397.Erdos491"
+          ],
+          "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+          "log": "/tmp/lean-verify-491-GCjr43S2/check/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 2.868,
+          "log_sha256": "2379e66ee777b624dcfa99f350f8a9383b62aa288549454d38b0f7e61d5965c8"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/lean-verify-491-GCjr43S2/proof/JSP000397/Erdos491.lean"
+          ],
+          "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+          "log": "/tmp/lean-verify-491-GCjr43S2/check/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 4.821,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/lean-verify-491-GCjr43S2/check/Audit0000.lean"
+          ],
+          "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+          "log": "/tmp/lean-verify-491-GCjr43S2/check/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 4.872,
+          "log_sha256": "632bfd688c6113a6cf74f93ca6f402cd99089b7a327da86e7c4365351e5d0603"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "declaration": "Audit491.intended",
+      "audit_file": "/tmp/lean-verify-491-GCjr43S2/check/Audit0001.lean",
+      "audit_sha256": "7379c3b65845e087270b5c4ad861710486ea74367ec580325917ce9847e8a876",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+JSP000397.AuditBridge"
+          ],
+          "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+          "log": "/tmp/lean-verify-491-GCjr43S2/check/0001-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 6.825,
+          "log_sha256": "65d2b9fb2ed74917bf545a55dc810e6241861ae7035405e3f7f43e6b18255039"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/lean-verify-491-GCjr43S2/proof/JSP000397/AuditBridge.lean"
+          ],
+          "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+          "log": "/tmp/lean-verify-491-GCjr43S2/check/0001-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 4.821,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/tmp/lean-verify-491-GCjr43S2/check/Audit0001.lean"
+          ],
+          "cwd": "/tmp/lean-verify-491-GCjr43S2/proof",
+          "log": "/tmp/lean-verify-491-GCjr43S2/check/0001-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 4.871,
+          "log_sha256": "f9048a44296f42c12ab4035bad252ec91a94c280bce816c043a2da2a66834ed3"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)\n",
+    "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "9fcc415bd0b091db52978c1d2f6295caea45ed05",
+    "git_status": "?? JSP000397/AuditBridge.lean",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000397/AuditBridge.lean": "b1ca40462bb83534c04cdedb2a630403d9ff308ea97e5454ece8e4bcef0166d5",
+      "JSP000397/Erdos491.lean": "0451cf4f1c60207f526ecef850748d7ed182efb74beebaca2a204a4e0b83357f",
+      "lake-manifest.json": "1e9f9c4f8314c3767d392e66fc94251e7b2f4635de3faf2fab23716ac95f7d15",
+      "lakefile.lean": null,
+      "lakefile.toml": "e566024c7f8a1b26794e8f4e6b83a2a7513102790bd706e5b09a67cfc71be70d",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "6c1d54b1b960d941df1a97ba59c5d13918b7884982efbe4146951518ce0e5991",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/tmp/lean-verify-491-GCjr43S2/proof",
+    "repository": "https://github.com/lluiseriksson/jsp-000397-lean",
+    "commit": "9fcc415bd0b091db52978c1d2f6295caea45ed05",
+    "toolchain": "leanprover/lean4:v4.34.1"
+  },
+  "problems": [
+    {
+      "id": "JSP-000397",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/9c07ad104a66d835e6318480010d5c17f940adec/FormalConjectures/ErdosProblems/491.lean",
+      "requirements": [
+        {
+          "id": "domain",
+          "description": "All real functions on the naturals additive on positive coprime pairs, without an extra hypothesis at zero.",
+          "targets": [
+            "main",
+            "bridge"
+          ],
+          "coverage": "full",
+          "evidence": "Erdos491.lean lines 14-19 and the explicit binders in AuditBridge."
+        },
+        {
+          "id": "gaps",
+          "description": "One strict uniform bound for all consecutive differences, including at zero.",
+          "targets": [
+            "main",
+            "bridge"
+          ],
+          "coverage": "full",
+          "evidence": "Erdos491.lean lines 16-19 and AuditBridge."
+        },
+        {
+          "id": "logarithm",
+          "description": "Existence of a real logarithmic coefficient with O(1) remainder at infinity.",
+          "targets": [
+            "main",
+            "bridge"
+          ],
+          "coverage": "full",
+          "evidence": "JSP000397.wirsing in JSP000397/WirsingCore.lean and the independent statement check in AuditBridge."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "problem": "JSP-000397",
+      "role": "theorem",
+      "module": "JSP000397.Erdos491",
+      "source": "JSP000397/Erdos491.lean",
+      "declaration": "JSP000397.erdos_491"
+    },
+    {
+      "id": "bridge",
+      "problem": "JSP-000397",
+      "role": "bridge",
+      "module": "JSP000397.AuditBridge",
+      "source": "JSP000397/AuditBridge.lean",
+      "declaration": "Audit491.intended"
+    }
+  ]
+}

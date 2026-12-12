@@ -1,0 +1,26 @@
+{
+  "ready_for_target_checks": true,
+  "issues": [],
+  "head": "9fcc415bd0b091db52978c1d2f6295caea45ed05",
+  "git_status": "?? JSP000397/AuditBridge.lean",
+  "toolchain_file": "leanprover/lean4:v4.34.1",
+  "file_sha256": {
+    "JSP000397/AuditBridge.lean": "b1ca40462bb83534c04cdedb2a630403d9ff308ea97e5454ece8e4bcef0166d5",
+    "JSP000397/Erdos491.lean": "0451cf4f1c60207f526ecef850748d7ed182efb74beebaca2a204a4e0b83357f",
+    "lake-manifest.json": "1e9f9c4f8314c3767d392e66fc94251e7b2f4635de3faf2fab23716ac95f7d15",
+    "lakefile.lean": null,
+    "lakefile.toml": "e566024c7f8a1b26794e8f4e6b83a2a7513102790bd706e5b09a67cfc71be70d",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+  },
+  "manual_preconditions": [
+    "isolation and resource limits established",
+    "clean source build and trusted cache provenance recorded",
+    "actual dependency SHAs match fixed evidence",
+    "tool binaries are trusted and match the pinned toolchain",
+    "all untracked inputs and module/source mappings reviewed"
+  ],
+  "checker_compatibility": "not_probed; inspect pinned checker separately",
+  "manifest_sha256": "6c1d54b1b960d941df1a97ba59c5d13918b7884982efbe4146951518ce0e5991",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}
