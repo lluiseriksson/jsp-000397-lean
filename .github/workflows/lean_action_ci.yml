@@ -1,0 +1,40 @@
+name: Lean CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+
+      - name: Install elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch Mathlib cache
+        run: lake exe cache get
+
+      - name: Build JSP000397
+        run: lake --wfail build
+
+      - name: Audit axioms
+        run: |
+          cat <<'LEAN' > /tmp/check_axioms.lean
+          import JSP000397
+          #check @JSP000397.erdos_491
+          #print axioms JSP000397.erdos_491
+          LEAN
+          lake env lean /tmp/check_axioms.lean | tee /tmp/axioms.txt
+          grep -Fx "'JSP000397.erdos_491' depends on axioms: [propext, Classical.choice, Quot.sound]" /tmp/axioms.txt

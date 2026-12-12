@@ -1,0 +1,4 @@
+[submodule "external/lean-proofs"]
+	path = external/lean-proofs
+	url = https://github.com/plby/lean-proofs.git
+	shallow = true
